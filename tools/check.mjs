@@ -19,7 +19,7 @@ const skillDir = join(root, 'skills', SKILL);
 const problems = [];
 const fail = (m) => problems.push(m);
 const read = (p) => readFileSync(p, 'utf8');
-const SKIP = new Set(['.git', 'node_modules', 'dist', '.test', 'shots']);
+const SKIP = new Set(['.git', 'node_modules', 'dist', '.test', '.test-run.log', 'shots']);
 
 function walk(dir, out = []) {
   for (const name of readdirSync(dir)) {

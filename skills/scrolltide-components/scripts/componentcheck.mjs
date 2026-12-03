@@ -57,7 +57,10 @@ async function loadChromium() {
 
 async function launch(chromium) {
   let last;
-  for (const opts of [{}, { channel: 'chrome' }, { channel: 'msedge' }]) {
+  // Without these flags Playwright's bundled browser draws WebGL in software (SwiftShader), which
+  // is correct but tens of times slower, so frame times would mean nothing.
+  const args = ['--enable-gpu', '--ignore-gpu-blocklist'];
+  for (const opts of [{ args }, { channel: 'chrome', args }, { channel: 'msedge', args }]) {
     try {
       return await chromium.launch(opts);
     } catch (e) {
@@ -223,7 +226,19 @@ const GLOBAL_RULES = () => {
       for (const r of list) {
         if (r.cssRules && !r.selectorText) walk(r.cssRules);
         else if (r.selectorText) {
-          for (const sel of r.selectorText.split(',').map((s) => s.trim())) {
+          // Split on top-level commas only: the commas inside :where(h1, h2) belong to one selector.
+          const parts = [];
+          let depth = 0, cur = '';
+          for (const ch of r.selectorText) {
+            if (ch === '(') depth++;
+            if (ch === ')') depth--;
+            if (ch === ',' && depth === 0) {
+              parts.push(cur.trim());
+              cur = '';
+            } else cur += ch;
+          }
+          parts.push(cur.trim());
+          for (const sel of parts) {
             const stripped = sel.replace(/:where\([^)]*\)/g, '').replace(/:is\([^)]*\)/g, '');
             if (!/[.#[]/.test(stripped) && bare.test(' ' + stripped)) found.push(`${src}: ${sel}`);
           }

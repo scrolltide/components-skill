@@ -1,5 +1,6 @@
 node_modules/
 dist/
 .test/
+.test-run.log
 component-shots/
 .DS_Store
