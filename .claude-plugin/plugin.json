@@ -1,0 +1,13 @@
+{
+  "name": "components",
+  "version": "1.0.0",
+  "description": "Build interactive components that feel physical (tilting cards, liquid WebGL buttons, snapping carousels, particle fields, moving text) as drop-in, accessible React components, and check every state with a script.",
+  "author": {
+    "name": "Scrolltide",
+    "url": "https://www.scrolltide.co"
+  },
+  "homepage": "https://github.com/scrolltide/components-skill",
+  "repository": "https://github.com/scrolltide/components-skill",
+  "license": "MIT",
+  "keywords": ["components", "micro-interactions", "springs", "webgl", "react", "accessibility"]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "scrolltide",
+  "owner": {
+    "name": "Scrolltide"
+  },
+  "metadata": {
+    "description": "Free Claude skills from Scrolltide: scroll-driven websites, physical components, WebGL shaders, drop-in sections and app screens."
+  },
+  "plugins": [
+    {
+      "name": "ai-studio",
+      "source": { "source": "github", "repo": "scrolltide/ai-studio-skill" },
+      "description": "Scroll-driven websites from the complete source of real Scrolltide builds, in a measured house style, checked at scroll checkpoints on desktop and phone.",
+      "author": { "name": "Scrolltide", "url": "https://www.scrolltide.co" },
+      "homepage": "https://github.com/scrolltide/ai-studio-skill",
+      "category": "design",
+      "keywords": ["website", "landing page", "scroll animation", "scrollytelling", "parallax", "frame sequence"]
+    },
+    {
+      "name": "components",
+      "source": { "source": "github", "repo": "scrolltide/components-skill" },
+      "description": "Interactive components that feel physical: springs, pointer physics, canvas and raw WebGL2, built drop-in and accessible, checked in every state.",
+      "author": { "name": "Scrolltide", "url": "https://www.scrolltide.co" },
+      "homepage": "https://github.com/scrolltide/components-skill",
+      "category": "design",
+      "keywords": ["components", "micro-interactions", "springs", "webgl", "react", "accessibility"]
+    },
+    {
+      "name": "shaders",
+      "source": { "source": "github", "repo": "scrolltide/shaders-skill" },
+      "description": "Animated WebGL2 backgrounds as single-file React components: seamless loops, grain, dithering, no dependencies, checked for loop seams and banding.",
+      "author": { "name": "Scrolltide", "url": "https://www.scrolltide.co" },
+      "homepage": "https://github.com/scrolltide/shaders-skill",
+      "category": "design",
+      "keywords": ["shaders", "webgl", "glsl", "gradient", "background", "react"]
+    },
+    {
+      "name": "sections",
+      "source": { "source": "github", "repo": "scrolltide/sections-skill" },
+      "description": "Drop-in page sections (footers, contact, pricing, features, CTAs) that add to a page without breaking it, tested inside a hostile host page.",
+      "author": { "name": "Scrolltide", "url": "https://www.scrolltide.co" },
+      "homepage": "https://github.com/scrolltide/sections-skill",
+      "category": "design",
+      "keywords": ["sections", "footer", "landing page", "css scoping", "react", "tailwind"]
+    },
+    {
+      "name": "ui",
+      "source": { "source": "github", "repo": "scrolltide/ui-skill" },
+      "description": "Application screens (dashboards, finance, CRM, admin) with data that adds up, SVG charts, dense type and scoped tokens, checked for contrast and clipping.",
+      "author": { "name": "Scrolltide", "url": "https://www.scrolltide.co" },
+      "homepage": "https://github.com/scrolltide/ui-skill",
+      "category": "design",
+      "keywords": ["dashboard", "app ui", "data visualization", "design tokens", "react", "accessibility"]
+    }
+  ]
+}
