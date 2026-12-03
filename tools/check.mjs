@@ -6,7 +6,7 @@
 //   install lines and the campaign tags on Scrolltide links.
 // - Nothing borrowed and nothing personal: no other product's name or host anywhere in the repo, and
 //   nothing that ties this account to a person (usernames, personal email, local paths).
-// - A bundled library (sections only) matches tools/library.lock.json byte for byte.
+// - A bundled library (AI Studio and Sections have one) matches tools/library.lock.json byte for byte.
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
